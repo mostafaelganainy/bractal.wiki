@@ -72,7 +72,7 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
             <Component2 .....>
         ) 
     ```
-Use the following for conditional rendering :
+  * Use the following for conditional rendering :
     ```javascript
         { VAL &&
             < …. />
