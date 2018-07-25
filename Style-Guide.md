@@ -15,9 +15,10 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
   * [Facebook](https://github.com/facebook/create-react-app/issues/87#issuecomment-234627904)
   * We took the side of "No .jsx". Since it absolutely make no difference in our case. PLUS, relay compiler would ignore *.jsx files completely.
 * All method definitions inside all Components MUST use the ES6 arrow notation and MUST NOT USE .bind(this)
-* Watch out Before submitting a pull request :
+* Watch out Before submitting a **pull request** :
   * Never submit a pull request, while errors are thrown in browser console.
   * Always, do a pull from the development branch, before submitting the pull request
+  * Smoke manual test, since we don't have fully automated tests in place. Test your new code, and any possibly surrounding or related parts of the system, and make sure that the specs of all the related components are fully functional.
 * CSS :
   * Use z-index wisely (No 1000s !!)
   * We use Font-awesome for icon sets, try to stick to the free icons from font-awesome
@@ -62,6 +63,7 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
     * ~/modules (Core & Other modules)
     * ~/modules (current module)
     * Relative (Same dir)
+  * Never use short or cryptic names
   * Use the following form for Long/Convoluted ternary operations (Specially inside components) :
     ```javascript
         ? (
@@ -71,14 +73,12 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
         ) 
     ```
 Use the following for conditional rendering :
-{ VAL &&
-    < …. />
-}
-
-  * 
-Never use short or cryptic names
-
-If conditional rendering will result in convoluted code, it MUST be moved a separate function or component. 
+    ```javascript
+        { VAL &&
+            < …. />
+        }
+    ```
+  * If conditional rendering will result in convoluted code, it MUST be moved a separate function or component. 
 Avoid nesting conditional rendering
 
 Always do a smoke test on most project tabs, before submitting a pull request
