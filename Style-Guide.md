@@ -11,9 +11,9 @@ So, to reduce the Pull Request comments cycles. Following is what we will use as
 * All folder names should be camelCase
 * All component names should be in PascalCase
 * Community isn't on the same page regarding the *.jsx extension. Check the following two links :
-** [Airbnb](https://github.com/airbnb/javascript/pull/985)
-** [Facebook](https://github.com/facebook/create-react-app/issues/87#issuecomment-234627904)
-** We take the side of "No .jsx". Since it absolutely make no difference in our case. PLUS, relay compiler would ignore *.jsx files completely.
+* * [Airbnb](https://github.com/airbnb/javascript/pull/985)
+* * [Facebook](https://github.com/facebook/create-react-app/issues/87#issuecomment-234627904)
+* * We take the side of "No .jsx". Since it absolutely make no difference in our case. PLUS, relay compiler would ignore *.jsx files completely.
 All method definitions inside all Components MUST use the ES6 arrow notation and MUST NOT USE .bind(this)
 Never submit a pull request, while errors are thrown in browser console.
 Always do a smoke test on most project tabs, before submitting a pull request
