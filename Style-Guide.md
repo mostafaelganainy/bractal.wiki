@@ -21,6 +21,10 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
 * CSS :
   * Use z-index wisely (No 1000s !!)
   * We use Font-awesome for icon sets, try to stick to the free icons from font-awesome
+  * For CSS Layout, use the following in order (As appropriate):
+    * CSS Grids
+    * CoreUI/LayoutHelpers
+    * FlexBox as a styled component
   * CSS props order :
     * Major Layout/positioning  :
       * display, Width, height, visibility, position, overflow, z-index, transform, text-align
@@ -58,22 +62,18 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
     * ~/modules (Core & Other modules)
     * ~/modules (current module)
     * Relative (Same dir)
-  * For CSS Layout, use the following in order (As appropriate):
-    * CSS Grids
-    * CoreUI/LayoutHelpers
-    * FlexBox as a styled component
-  * 
-Never use short or cryptic names
-We always try to use font-awesome whenever possible
-Any new form input required, should be added first as a Tcomb template
-Use the following form for Long/Convoluted ternary operations (Specially inside components) :
-? (
-) : (
-)
+  * Use the following form for Long/Convoluted ternary operations (Specially inside components) :
+    `? (
+    ) : (
+    )`
 Use the following for conditional rendering :
 { VAL &&
     < …. />
 }
+
+  * 
+Never use short or cryptic names
+
 If conditional rendering will result in convoluted code, it MUST be moved a separate function or component. 
 Avoid nesting conditional rendering
 
