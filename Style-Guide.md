@@ -63,9 +63,9 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
     * ~/modules (current module)
     * Relative (Same dir)
   * Use the following form for Long/Convoluted ternary operations (Specially inside components) :
-    `? (
+    ? (
     ) : (
-    )`
+    ) 
 Use the following for conditional rendering :
 { VAL &&
     < …. />
