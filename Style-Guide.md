@@ -80,6 +80,9 @@ So, to reduce the Pull Request comments' cycles. Following is what we will use a
     ```
   * If conditional rendering will result in convoluted code, it MUST be moved a separate function or component. 
 Avoid nesting conditional rendering
+* General Coding guidelines :
+  * If a hack/workaround/special-handling is needed. (Like calling document.getElementByName, Class or ID), then first it must be absolutely necessary, second it must be wrapped in a separate component/utility.
+
 
 Always do a smoke test on most project tabs, before submitting a pull request
 Always, close the app, and refetch, compile relay, then start testing, before submitting a pull request
